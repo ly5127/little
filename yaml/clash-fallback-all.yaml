@@ -7,7 +7,7 @@
 proxy-providers:
 
   机场名称:
-    url: "机场订阅地址"  
+    url: "https://s.sdncimcin.xyz/link/m2JuQcxnT4zTGnbV?clash=1"  
     type: http
     interval: 86400
     health-check:
